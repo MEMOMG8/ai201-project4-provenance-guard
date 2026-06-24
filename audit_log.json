@@ -1,0 +1,301 @@
+[
+  {
+    "content_id": "9f65a543-8fa6-4787-a9fb-966532a797ed",
+    "creator_id": "test-user-1",
+    "timestamp": "2026-06-24T16:14:51.165618+00:00",
+    "attribution": "likely_ai",
+    "confidence": 0.8,
+    "llm_score": 0.8,
+    "llm_reasoning": "overly formal language and generic phrase structure are indicative of AI generation",
+    "stylo_score": null,
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "f368dc38-1127-478f-80b5-e9436124a1c4",
+    "creator_id": "test-ai",
+    "timestamp": "2026-06-24T16:33:34.407061+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.6235,
+    "llm_score": 0.8,
+    "llm_reasoning": "overly formal language and generic phrases suggest AI generation",
+    "stylo_score": 0.2958,
+    "stylo_details": {
+      "sentence_count": 3,
+      "mean_sentence_length": 14.33,
+      "sentence_length_std_dev": 5.44,
+      "variance_score": 0.3204,
+      "type_token_ratio": 0.8837,
+      "ttr_score": 0.25
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "a01a31f1-d73e-48aa-a65c-19d77d3131ab",
+    "creator_id": "test-ai",
+    "timestamp": "2026-06-24T16:33:59.196330+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.6235,
+    "llm_score": 0.8,
+    "llm_reasoning": "overly formal language and generic phrases suggest AI generation",
+    "stylo_score": 0.2958,
+    "stylo_details": {
+      "sentence_count": 3,
+      "mean_sentence_length": 14.33,
+      "sentence_length_std_dev": 5.44,
+      "variance_score": 0.3204,
+      "type_token_ratio": 0.8837,
+      "ttr_score": 0.25
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "192da7c9-22f4-4554-8034-f2151bc30c70",
+    "creator_id": "test-ai",
+    "timestamp": "2026-06-24T16:48:15.797554+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.6235,
+    "llm_score": 0.8,
+    "llm_reasoning": "overly formal language and repetitive phrase structure are characteristic of AI-generated text",
+    "stylo_score": 0.2958,
+    "stylo_details": {
+      "sentence_count": 3,
+      "mean_sentence_length": 14.33,
+      "sentence_length_std_dev": 5.44,
+      "variance_score": 0.3204,
+      "type_token_ratio": 0.8837,
+      "ttr_score": 0.25
+    },
+    "status": "under_review",
+    "appeal_reasoning": "I wrote this myself for a university policy brief. I am a non-native English speaker and my academic writing style may appear more formal than typical.",
+    "appeal_timestamp": "2026-06-24T16:55:35.577700+00:00"
+  },
+  {
+    "content_id": "5268e4de-adcf-4d0f-83fc-0e15dda5fada",
+    "creator_id": "test-human",
+    "timestamp": "2026-06-24T16:48:23.526783+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.2048,
+    "llm_score": 0.21,
+    "llm_reasoning": "the text includes casual language, personal experience, and subjective opinions, which are characteristic of human writing",
+    "stylo_score": 0.1951,
+    "stylo_details": {
+      "sentence_count": 5,
+      "mean_sentence_length": 11.2,
+      "sentence_length_std_dev": 6.68,
+      "variance_score": 0.1656,
+      "type_token_ratio": 0.875,
+      "ttr_score": 0.25
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "4a41da64-7013-44c0-8fae-61e19502ce00",
+    "creator_id": "test-formal",
+    "timestamp": "2026-06-24T16:48:32.486104+00:00",
+    "attribution": "uncertain",
+    "confidence": 0.5632,
+    "llm_score": 0.71,
+    "llm_reasoning": "formal tone and technical vocabulary are consistent with AI-generated text, but sentence structure and context-specific knowledge suggest possible human input",
+    "stylo_score": 0.2906,
+    "stylo_details": {
+      "sentence_count": 2,
+      "mean_sentence_length": 21.5,
+      "sentence_length_std_dev": 5.5,
+      "variance_score": 0.3125,
+      "type_token_ratio": 0.8605,
+      "ttr_score": 0.25
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "1241848d-5825-4642-85d2-20ef2a829616",
+    "creator_id": "test-borderline",
+    "timestamp": "2026-06-24T16:48:38.847820+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3184,
+    "llm_score": 0.31,
+    "llm_reasoning": "text has a personal tone and nuanced discussion, with grammatical errors and informal language typical of human writing",
+    "stylo_score": 0.334,
+    "stylo_details": {
+      "sentence_count": 3,
+      "mean_sentence_length": 13.0,
+      "sentence_length_std_dev": 4.97,
+      "variance_score": 0.3792,
+      "type_token_ratio": 0.8974,
+      "ttr_score": 0.25
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "82d09464-15da-4679-8afd-d0ed8e1dd5c8",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:54.401965+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "c2e99b7b-3165-49fc-9805-26259f90b236",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:55.060732+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "827fc303-e09b-49f8-b049-fc16e667a579",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:55.476674+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "136cc614-4f7c-479c-a56d-d312d4abf033",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:55.846424+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "1b1ee0d2-e88a-4911-96c6-3fa7ebc46767",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:56.101975+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "f64f9858-7b2e-4349-86f2-0dad757c785c",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:56.371184+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "5c55c07e-842e-4e1e-bd79-7c8ed209bc6b",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:56.754491+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "05f48aba-918f-41e2-8e39-c9babf5df21b",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:57.224289+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "7c097312-44e9-45e9-beb2-9d583f529363",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:57.734661+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  },
+  {
+    "content_id": "b050f1ea-9b41-4323-821b-4fd3b8946e29",
+    "creator_id": "ratelimit-test",
+    "timestamp": "2026-06-24T16:55:58.200314+00:00",
+    "attribution": "likely_human",
+    "confidence": 0.3115,
+    "llm_score": 0.21,
+    "llm_reasoning": "brief and simple sentence structure, lacks typical AI-generated nuances",
+    "stylo_score": 0.5,
+    "stylo_details": {
+      "note": "text too short for reliable stylometrics"
+    },
+    "status": "classified",
+    "appeal_reasoning": null,
+    "appeal_timestamp": null
+  }
+]
